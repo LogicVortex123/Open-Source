@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.heading { 
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body {
+    background: rgb(39, 141, 244);
+}
+
+.heading img {
+    margin-left: 80px;
+    width: 120px;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+    
+ul li {
+    margin-left: 90px;
+    font-size: 18px;
+    font-weight: bold;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.sign {
+    border: solid orangered ;
+    padding: 5px;
+    background: orangered;
+}
+
+.acc {
+    padding: 5px;
+    background: orangered;
+    
+}
+
+ul li a {
+    color: black;
+}
+
+ul li a:hover {
+    color: green;
+}
+
+.text {
+    position: absolute;
+    left: 470px;
+    font-size: 30px;
+    color: antiquewhite;
+    font-weight: bold;
+    font-family: cursive;
+}
+
+.last {
+    position: absolute;
+    top: 55%;
+    left: 34%;
+    
+}
+
+.sep {
+    margin: 20px;
+    padding: 20px;
+}
+
+#plan {
+    background: rgb(233, 98, 49);
+    font-weight: bold;
+    color: black;
+    font-size: 25px;
+}
+ 
+input {
+    font-size: 16px;
+}
+
+
+body {
+    background-image: url(https://www.shutterstock.com/shutterstock/videos/3721742803/thumb/1.jpg?ip=x480);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+
+.us {
+    position: relative;
+    left: 30px;
+}
+
+#plan:hover {
+    color: green;
+}
